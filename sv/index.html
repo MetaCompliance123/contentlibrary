@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<title>Innehållsbibliotek 2026</title>
+<link rel="stylesheet" type="text/css" href="../css/style.css">
+</head>
+<body>
+
+<div class="bubble-container" id="bubbleContainer"></div>
+<div class="container">
+  <div class="header" id="scrollHeader">
+    <div class="logo"><img src="../img/logo.png"></div>
+    <h1>Innehållsbibliotek</h1>
+    <div class="year">2026</div>
+    <div class="language">
+      <a href="../en/index.html">Engelska</a>
+      <a href="../de/index.html">Tyska</a>
+      <a href="../fr/index.html">Franska</a>
+      <a href="../es/index.html">Spanska</a>
+      <a href="../pt/index.html">Portugisiska</a>
+      <a href="../da/index.html">Danska</a>
+      <a href="../sv/index.html" class="active">Svenska</a>
+      <a href="../no/index.html">Norska</a>
+      <a href="../nl/index.html">Nederländska</a>
+    </div>
+    <div class="description">
+      Observera: det här är en översikt över tillgängliga titlar, men nytt innehåll släpps löpande.
+    </div>
+
+    <div class="dropdown content">
+      <p>Innehållstyp</p>
+      <div class="dropdown-btn" onclick="toggleDropdown(this)">
+        Video
+        <div class="arrow"></div>
+      </div>
+      <div class="dropdown-content">
+        <a href="#">Video</a>
+        <a href="interaction.html">Interaktioner</a>
+        <a href="scorm.html">SCORM-kurser</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="list-container" id="listContainer"><div id="list"></div></div>
+</div>
+
+<script>
+const contentType="video";
+const bundles=[
+{title:"Aktuellt",file:"topical"},
+{title:"Artificiell intelligens",file:"artificial-intelligence"},
+{title:"Attacker och bedrägerier",file:"attacks-scams"},
+{title:"Chefskurser",file:"executive-training"},
+{title:"City factory",file:"city-factory"},
+{title:"Cyber core",file:"cyber-core"},
+{title:"Fysisk säkerhet",file:"physical-security"},
+{title:"GDPR och dataskydd",file:"gdpr"},
+{title:"Grundkurser i cybersäkerhet – Artificiell intelligens",file:"cf-ai"},
+{title:"Grundkurser i cybersäkerhet – Lösenord, autentisering och identitetshantering",file:"cf-passwords"},
+{title:"Grundkurser i cybersäkerhet – Phishing och social engineering",file:"cf-phishing"},
+{title:"Grundkurser i cybersäkerhet – Var säker på nätet",file:"cf-staying-safe"},
+{title:"Informationssäkerhet",file:"information-security"},
+{title:"Interna hot och rapportering",file:"insider-threats"},
+{title:"Lagar och förordningar",file:"legislation"},
+{title:"NIS2",file:"nis2"},
+{title:"Phishing",file:"phishing"},
+{title:"Rollbaserade kurser – Administratörer",file:"departmental-privileged"},
+{title:"Rollbaserade kurser – Ekonomi",file:"departmental-finance"},
+{title:"Rollbaserade kurser – HR",file:"departmental-hr"},
+{title:"Rollbaserade kurser – Inköp",file:"departmental-procurement"},
+{title:"Rollbaserade kurser – Juridik",file:"departmental-legal"},
+{title:"Rollbaserade kurser – Marketing",file:"departmental-marketing"},
+{title:"Rollbaserade kurser – Sälj",file:"departmental-sales"},
+{title:"Skadlig kod och malware",file:"malicious-software"},
+{title:"Social engineering",file:"social-engineering"},
+{title:"Sociala medier",file:"social-networks"}
+];
+</script>
+<script type="text/javascript" src="../js/script.js"></script>
+
+</body>
+</html>

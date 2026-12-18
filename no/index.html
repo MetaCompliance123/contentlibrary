@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<title>Nano innholdsbibliotek 2026</title>
+<link rel="stylesheet" type="text/css" href="../css/style.css">
+</head>
+<body>
+
+<div class="bubble-container" id="bubbleContainer"></div>
+<div class="container">
+  <div class="header" id="scrollHeader">
+    <div class="logo"><img src="../img/logo.png"></div>
+    <h1>Nano innholdsbibliotek</h1>
+    <div class="year">2026</div>
+    <div class="language">
+      <a href="../en/index.html">Engelsk</a>
+      <a href="../de/index.html">Tysk</a>
+      <a href="../fr/index.html">Fransk</a>
+      <a href="../es/index.html">Spansk</a>
+      <a href="../pt/index.html">Portugisisk</a>
+      <a href="../da/index.html">Dansk</a>
+      <a href="../sv/index.html">Svensk</a>
+      <a href="../no/index.html" class="active">Norsk</a>
+      <a href="../nl/index.html">Nederlandsk</a>
+    </div>
+    <div class="description">
+      Merk: Dette innholdsbiblioteket gir en oversikt over tilgjengelige titler, men nytt innhold publiseres jevnlig.
+    </div>
+
+    <div class="dropdown content">
+      <p>Innholdstype</p>
+      <div class="dropdown-btn" onclick="toggleDropdown(this)">
+        Video
+        <div class="arrow"></div>
+      </div>
+      <div class="dropdown-content">
+        <a href="#">Video</a>
+        <a href="interaction.html">Interaksjoner</a>
+        <a href="scorm.html">SCORM-kurs</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="list-container" id="listContainer"><div id="list"></div></div>
+</div>
+
+<script>
+const contentType="video";
+const bundles=[
+{title:"Aktuelt",file:"topical"},
+{title:"Angrep og svindel",file:"attacks-scams"},
+{title:"Avdelingsserie - HR",file:"departmental-hr"},
+{title:"Avdelingsserie - Innkjøp",file:"departmental-procurement"},
+{title:"Avdelingsserie - Juridisk",file:"departmental-legal"},
+{title:"Avdelingsserie - Markedsføring",file:"departmental-marketing"},
+{title:"Avdelingsserie - Privilegerte brukere",file:"departmental-privileged"},
+{title:"Avdelingsserie - Salg",file:"departmental-sales"},
+{title:"Avdelingsserie - Økonomi",file:"departmental-finance"},
+{title:"City Factory",file:"city-factory"},
+{title:"Cyber Core",file:"cyber-core"},
+{title:"Fysisk sikkerhet",file:"physical-security"},
+{title:"GDPR",file:"gdpr"},
+{title:"Grunnkurs i cybersikkerhet – Hvordan være trygg på nettet",file:"cf-staying-safe"},
+{title:"Grunnkurs i cybersikkerhet – Kunstig intelligens",file:"cf-ai"},
+{title:"Grunnkurs i cybersikkerhet – Passord, verifisering og identitetsstyring",file:"cf-passwords"},
+{title:"Grunnkurs i cybersikkerhet – Phishing og sosial manipulasjon",file:"cf-phishing"},
+{title:"Informasjonssikkerhet",file:"information-security"},
+{title:"Innsidetrusler og rapportering",file:"insider-threats"},
+{title:"Kunstig intelligens",file:"artificial-intelligence"},
+{title:"Lederopplæring",file:"executive-training"},
+{title:"Lovgivning",file:"legislation"},
+{title:"NIS2",file:"nis2"},
+{title:"Phishing",file:"phishing"},
+{title:"Skadelig programvare",file:"malicious-software"},
+{title:"Social engineering",file:"social-engineering"},
+{title:"Sosiale nettverk",file:"social-networks"}
+];
+</script>
+<script type="text/javascript" src="../js/script.js"></script>
+
+</body>
+</html>

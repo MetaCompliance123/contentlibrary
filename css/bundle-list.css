@@ -59,3 +59,12 @@ p {
         color: #3936a3;
     }
 }
+/* column-first order (left column top to bottom, then right); DOM order stays natural */
+@media (min-width: 561px) {
+    .bundle-list.cols li { order: var(--d, 0); background-color: transparent; color: #27116d; }
+    .bundle-list.cols li.sd {
+        background-color: rgba(255,255,255,.5);
+        border-radius: 5px;
+        color: #3936a3;
+    }
+}

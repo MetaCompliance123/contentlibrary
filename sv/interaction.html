@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<title>Innehållsbibliotek 2026</title>
+<link rel="stylesheet" type="text/css" href="../css/style.css">
+</head>
+<body>
+
+<div class="bubble-container" id="bubbleContainer"></div>
+<div class="container">
+  <div class="header" id="scrollHeader">
+    <div class="logo"><img src="../img/logo.png"></div>
+    <h1>Innehållsbibliotek</h1>
+    <div class="year">2026</div>
+    <div class="language">
+      <a href="../en/interaction.html">Engelska</a>
+      <a href="../de/interaction.html">Tyska</a>
+      <a href="../fr/interaction.html">Franska</a>
+      <a href="../es/interaction.html">Spanska</a>
+      <a href="../pt/interaction.html">Portugisiska</a>
+      <a href="../da/interaction.html">Danska</a>
+      <a href="../sv/interaction.html" class="active">Svenska</a>
+      <a href="../no/interaction.html">Norska</a>
+      <a href="../nl/interaction.html">Nederländska</a>
+    </div>
+    <div class="description">
+      Observera: det här är en översikt över tillgängliga titlar, men nytt innehåll släpps löpande.
+    </div>
+
+    <div class="dropdown">
+      <p>Innehållstyp</p>
+      <div class="dropdown-btn" onclick="toggleDropdown(this)">
+        Interaktioner
+        <div class="arrow"></div>
+      </div>
+      <div class="dropdown-content">
+        <a href="index.html">Video</a>
+        <a href="#">Interaktioner</a>
+        <a href="scorm.html">SCORM-kurser</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="list-container" id="listContainer"><div id="list"></div></div>
+</div>
+
+<script>
+const contentType="interaction";
+const bundles=[
+{title:"Artificiell intelligens",file:"artificial-intelligence"},
+{title:"Chefskurser",file:"executive-training"},
+{title:"Cyber core",file:"cyber-core"},
+{title:"Fysisk säkerhet",file:"physical-security"},
+{title:"GDPR och dataskydd",file:"gdpr"},
+{title:"Grundkurser i cybersäkerhet – Artificiell intelligens",file:"cf-ai"},
+{title:"Grundkurser i cybersäkerhet – Lösenord, autentisering och identitetshantering",file:"cf-passwords"},
+{title:"Grundkurser i cybersäkerhet – Phishing och social engineering",file:"cf-phishing"},
+{title:"Grundkurser i cybersäkerhet – Var säker på nätet",file:"cf-staying-safe"},
+{title:"Informationssäkerhet",file:"information-security"},
+{title:"Phishing",file:"phishing"},
+{title:"Social engineering",file:"social-engineering"}
+];
+</script>
+<script type="text/javascript" src="../js/script.js"></script>
+
+</body>
+</html>

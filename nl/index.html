@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<title>Nano-contentbibliotheek 2026</title>
+<link rel="stylesheet" type="text/css" href="../css/style.css">
+</head>
+<body>
+
+<div class="bubble-container" id="bubbleContainer"></div>
+<div class="container">
+  <div class="header" id="scrollHeader">
+    <div class="logo"><img src="../img/logo.png"></div>
+    <h1>Nano-contentbibliotheek</h1>
+    <div class="year">2026</div>
+    <div class="language">
+      <a href="../en/index.html">Engels</a>
+      <a href="../de/index.html">Duits</a>
+      <a href="../fr/index.html">Frans</a>
+      <a href="../es/index.html">Spaans</a>
+      <a href="../pt/index.html">Portugees</a>
+      <a href="../da/index.html">Deens</a>
+      <a href="../sv/index.html">Zweeds</a>
+      <a href="../no/index.html">Noors</a>
+      <a href="../nl/index.html" class="active">Nederlands</a>
+    </div>
+    <div class="description">
+      Let op: deze contentbibliotheek geeft een overzicht van de beschikbare titels, maar er wordt regelmatig nieuwe content uitgebracht.
+    </div>
+
+    <div class="dropdown content">
+      <p>Contenttype</p>
+      <div class="dropdown-btn" onclick="toggleDropdown(this)">
+        Video
+        <div class="arrow"></div>
+      </div>
+      <div class="dropdown-content">
+        <a href="#">Video</a>
+        <a href="interaction.html">Interacties</a>
+        <a href="scorm.html">SCORM-cursussen</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="list-container" id="listContainer"><div id="list"></div></div>
+</div>
+
+<script>
+const contentType="video";
+const bundles=[
+{title:"Aanvallen en oplichting",file:"attacks-scams"},
+{title:"Actueel",file:"topical"},
+{title:"Afdelingsreeks - Financiën",file:"departmental-finance"},
+{title:"Afdelingsreeks - Gebruikers met speciale rechten",file:"departmental-privileged"},
+{title:"Afdelingsreeks - HR",file:"departmental-hr"},
+{title:"Afdelingsreeks - Inkoop",file:"departmental-procurement"},
+{title:"Afdelingsreeks - Juridisch",file:"departmental-legal"},
+{title:"Afdelingsreeks - Marketing",file:"departmental-marketing"},
+{title:"Afdelingsreeks - Verkoop",file:"departmental-sales"},
+{title:"AVG (GDPR)",file:"gdpr"},
+{title:"Basiscursussen cyberbeveiliging – Artificiële intelligentie",file:"cf-ai"},
+{title:"Basiscursussen cyberbeveiliging – Phishing en social engineering",file:"cf-phishing"},
+{title:"Basiscursussen cyberbeveiliging – Veilig internetgebruik",file:"cf-staying-safe"},
+{title:"Basiscursussen cyberbeveiliging – Wachtwoorden, authenticatie en identiteitsbeheer",file:"cf-passwords"},
+{title:"City Factory",file:"city-factory"},
+{title:"Cyber Core",file:"cyber-core"},
+{title:"Fysieke beveiliging",file:"physical-security"},
+{title:"Informatiebeveiliging",file:"information-security"},
+{title:"Interne dreigingen en melden",file:"insider-threats"},
+{title:"Kunstmatige intelligentie",file:"artificial-intelligence"},
+{title:"NIS2",file:"nis2"},
+{title:"OWASP 2021",file:"owasp-2021"},
+{title:"OWASP 2025 - Veilig programmeren",file:"secure-coding"},
+{title:"Phishing",file:"phishing"},
+{title:"Schadelijke software",file:"malicious-software"},
+{title:"Social engineering",file:"social-engineering"},
+{title:"Sociale netwerken",file:"social-networks"},
+{title:"Training voor leidinggevenden",file:"executive-training"},
+{title:"Wetgeving",file:"legislation"}
+];
+</script>
+<script type="text/javascript" src="../js/script.js"></script>
+
+</body>
+</html>

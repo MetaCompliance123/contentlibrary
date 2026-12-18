@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<title>Nano innholdsbibliotek 2026</title>
+<link rel="stylesheet" type="text/css" href="../css/style.css">
+</head>
+<body>
+
+<div class="bubble-container" id="bubbleContainer"></div>
+<div class="container">
+  <div class="header" id="scrollHeader">
+    <div class="logo"><img src="../img/logo.png"></div>
+    <h1>Nano innholdsbibliotek</h1>
+    <div class="year">2026</div>
+    <div class="language">
+      <a href="../en/interaction.html">Engelsk</a>
+      <a href="../de/interaction.html">Tysk</a>
+      <a href="../fr/interaction.html">Fransk</a>
+      <a href="../es/interaction.html">Spansk</a>
+      <a href="../pt/interaction.html">Portugisisk</a>
+      <a href="../da/interaction.html">Dansk</a>
+      <a href="../sv/interaction.html">Svensk</a>
+      <a href="../no/interaction.html" class="active">Norsk</a>
+      <a href="../nl/interaction.html">Nederlandsk</a>
+    </div>
+    <div class="description">
+      Merk: Dette innholdsbiblioteket gir en oversikt over tilgjengelige titler, men nytt innhold publiseres jevnlig.
+    </div>
+
+    <div class="dropdown">
+      <p>Innholdstype</p>
+      <div class="dropdown-btn" onclick="toggleDropdown(this)">
+        Interaksjoner
+        <div class="arrow"></div>
+      </div>
+      <div class="dropdown-content">
+        <a href="index.html">Video</a>
+        <a href="#">Interaksjoner</a>
+        <a href="scorm.html">SCORM-kurs</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="list-container" id="listContainer"><div id="list"></div></div>
+</div>
+
+<script>
+const contentType="interaction";
+const bundles=[
+{title:"Cyber Core",file:"cyber-core"},
+{title:"Fysisk sikkerhet",file:"physical-security"},
+{title:"GDPR",file:"gdpr"},
+{title:"Grunnkurs i cybersikkerhet – Hvordan være trygg på nettet",file:"cf-staying-safe"},
+{title:"Grunnkurs i cybersikkerhet – Kunstig intelligens",file:"cf-ai"},
+{title:"Grunnkurs i cybersikkerhet – Passord, verifisering og identitetsstyring",file:"cf-passwords"},
+{title:"Grunnkurs i cybersikkerhet – Phishing og sosial manipulasjon",file:"cf-phishing"},
+{title:"Informasjonssikkerhet",file:"information-security"},
+{title:"Kunstig intelligens",file:"artificial-intelligence"},
+{title:"Lederopplæring",file:"executive-training"},
+{title:"Phishing",file:"phishing"},
+{title:"Social engineering",file:"social-engineering"}
+];
+</script>
+<script type="text/javascript" src="../js/script.js"></script>
+
+</body>
+</html>
